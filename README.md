@@ -13,7 +13,6 @@
    - **Zenodo DOI:** https://doi.org/10.5281/zenodo.24518288  
    - **Direct PDF:** https://zenodo.org/records/24518288/files/Yakimenko_2026_Democratizing_Cognitive_Capital_WP.pdf  
    - **SSRN:** https://ssrn.com/abstract=7753638 (`Abstract ID: 7753638`)  
-   - **SocArXiv:** https://osf.io/preprints/socarxiv/xz689_v1  
    - **JEL Codes:** `O33, D31, D63, H41, H54, J24, L51, R53`
 
 2. **Companion Russian Monograph (625 pp., November 18, 2026):**  
