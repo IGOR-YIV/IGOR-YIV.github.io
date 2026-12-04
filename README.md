@@ -16,7 +16,7 @@
 
 2. **Companion Russian Monograph (2026):**  
    *Демократизация когнитивного капитала: публичная инфраструктура искусственного интеллекта, антирентное управление и инклюзивный рост в экономике XXI века*  
-   - **Zenodo Concept DOI (latest version):** https://doi.org/10.5281/zenodo.23867321 (v1 DOI: `10.5281/zenodo.23867322`)
+   - **Zenodo Concept DOI (latest version):** https://doi.org/10.5281/zenodo.23867321 (v1 DOI: `10.5281/zenodo.24817026`)
 
 ## Selected Peer-Reviewed Articles (2013–2015) & Registered IP (2026)
 - 3 peer-reviewed articles on Russian monetary macroeconomics, regional modeling, and Moscow agglomeration economics (*Вестник РАЕН* 2013; *Инновации и инвестиции* 2015).

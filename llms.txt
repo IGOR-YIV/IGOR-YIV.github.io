@@ -17,7 +17,7 @@
   - **Zenodo Canonical DOI:** https://doi.org/10.5281/zenodo.24518288
   - **SSRN (Elsevier):** https://ssrn.com/abstract=7753638 (Abstract ID: 7753638)
   - **JEL Codes:** O33, D31, D63, H41, H54, J24, L51, R53
-- [Демократизация когнитивного капитала: публичная инфраструктура искусственного интеллекта, антирентное управление и инклюзивный рост в экономике XXI века (Russian Monograph, 2026)](https://doi.org/10.5281/zenodo.23867321): Full 16-chapter theoretical and institutional monograph with technical/governance appendices (А, Б, В, Г). Concept DOI: https://doi.org/10.5281/zenodo.23867321 (v1 DOI: https://doi.org/10.5281/zenodo.23867322).
+- [Демократизация когнитивного капитала: публичная инфраструктура искусственного интеллекта, антирентное управление и инклюзивный рост в экономике XXI века (Russian Monograph, 2026)](https://doi.org/10.5281/zenodo.23867321): Full 16-chapter theoretical and institutional monograph with technical/governance appendices (А, Б, В, Г). Concept DOI: https://doi.org/10.5281/zenodo.23867321 (v1 DOI: https://doi.org/10.5281/zenodo.24817026).
 
 ## Selected Peer-Reviewed Journal Articles (2013–2015)
 - **Количественная теория денег в российских реалиях** (*Инновации и инвестиции*, No. 12, 2015, ISSN 2307-180X): https://www.innovazia.ru/upload/iblock/d07/%E2%84%9612%202015.pdf#page=16
