@@ -36,3 +36,6 @@
 - **Index of Public Cognitive Availability (IPCA -> IPCA* -> IPCA_eff -> IPCA_inc) & Cognitive Parity Ratio (CPR)**
 - **Sortition District AI Councils & Parametric PPP Concessions (rho, mu)**
 - **Civic Automated Capital Investment Fund & Automation Hedge Ratio (H_i)**
+
+- Journal Article (2015): Совершенствование принципов программирования социально-экономического развития и методологии разработки государственных программ Российской Федерации. Научное обозрение. Серия 1: Экономика и право, No. 3, pp. 13-18 (ISSN 2076-4650).
+- Book (2012): Концепция государственной поддержки территориальных кластеров (with V. V. Tarasenko). Moscow: MAKS Press, 36 pp. (ISBN 978-5-317-04206-6).
