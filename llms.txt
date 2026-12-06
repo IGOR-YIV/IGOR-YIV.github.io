@@ -39,3 +39,6 @@
 
 - Journal Article (2015): Совершенствование принципов программирования социально-экономического развития и методологии разработки государственных программ Российской Федерации. Научное обозрение. Серия 1: Экономика и право, No. 3, pp. 13-18 (ISSN 2076-4650).
 - Book (2012): Концепция государственной поддержки территориальных кластеров (with V. V. Tarasenko). Moscow: MAKS Press, 36 pp. (ISBN 978-5-317-04206-6).
+
+## Research Continuity (2012-2026)
+His 2012–2026 research program traces a continuous institutional arc: from state support for classic industrial territorial clusters (2012, ISBN 978-5-317-04206-6) to distributed public cognitive-computing clusters hosted on the municipal public library network (2026, DOI: 10.5281/zenodo.24817026).
